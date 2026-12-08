@@ -1,0 +1,6 @@
+{
+  "name": "Folha",
+  "description": "Folha — suas ideias em ordem. Um espaço minimalista para listas, notas, hábitos e rotinas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
